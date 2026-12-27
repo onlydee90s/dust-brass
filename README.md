@@ -117,3 +117,29 @@ DUST & BRASS is freeware. It is free to download and use, including in commercia
 ## Support
 
 Please report problems through GitHub Issues in this repository. Include your MPC model, MPC OS version, plugin version and the preset / steps that reproduce the problem.
+
+## FAQ / Questions and contact
+
+### How do I install DUST & BRASS?
+
+Download `dust-brass-1.1.5-mpc-sdk.zip` from the [v1.1.5 release](https://github.com/onlydee90s/dust-brass/releases/tag/v1.1.5), unzip it, and copy the `Underdog - VST - DUST & BRASS` folder to `VST2 Plugins/` at the root of the MPC internal drive, SD card or USB drive. Then rescan plugins or restart the MPC and load DUST & BRASS on a plugin track. It is also listed in the Open MPC catalog as a closed-source package.
+
+### What do I need to run it?
+
+An Akai MPC standalone device with MPC OS 3.10.1 or later and External Plugin Support enabled. Gen1 (arm32) and Gen2 (arm64) builds are included. It is not for MPC Sample.
+
+### Is it free? Is the source code available?
+
+Yes, DUST & BRASS is free to download and use, including in commercial music productions — see [LICENSE](LICENSE). It is closed source: this repository contains the release package, documentation and issue tracker only, and the source code is not published.
+
+### How many presets are included?
+
+36 presets, built from the STRINGS, BRASS and GHOST layers with Poly, Minor Stab and Choke voice modes. See the preset list and examples above.
+
+### The plugin does not show up, or something does not work. What can I do?
+
+Check that External Plugin Support is enabled, that you are on MPC OS 3.10.1 or later, and that the `Underdog - VST - DUST & BRASS` folder sits directly inside `VST2 Plugins/`. Then rescan plugins or restart the MPC. Save your project before installing or updating plugins. If it still does not work, open an issue (below) with your MPC model, MPC OS version and what happens.
+
+### Questions, bug reports and contact
+
+Please use [GitHub Issues](https://github.com/onlydee90s/dust-brass/issues) in this repository for questions, bug reports, feature requests and any other contact about DUST & BRASS. When reporting a problem, include your MPC model, MPC OS version, the plugin version and the steps that trigger the issue. There is no support email — Issues is the contact channel, so answers stay visible for other users too.
